@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "packageId": "org.melora.music.updatertest",
+  "fingerprints": [
+    "9426c6d81193c41fa745872276b2726f159b5cc6b13b2c1f185a8233a765998c"
+  ],
+  "description": "Disposable updater test trust manifest (throwaway test key). Not production."
+}

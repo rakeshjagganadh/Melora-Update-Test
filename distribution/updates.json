@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "packageId": "org.melora.music.updatertest",
+  "packageName": "org.melora.music.updatertest",
+  "channel": "stable",
+  "suggestedVersionCode": 66,
+  "packages": [
+    {
+      "versionName": "2.5.4",
+      "versionCode": 66
+    },
+    {
+      "versionName": "2.5.3",
+      "versionCode": 65
+    }
+  ],
+  "releases": [
+    {
+      "versionName": "2.5.4",
+      "versionCode": 66,
+      "tag": "updater-test-v66",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "minAppVersion": "2.5.3",
+      "releaseNotes": {
+        "en": "https://raw.githubusercontent.com/rakeshjagganadh/Melora-Update-Test/main/changelogs/2.5.4/en-US.md"
+      },
+      "artifacts": [
+        {
+          "variant": "full",
+          "abi": "universal",
+          "fileName": "Melora-full-universal-release.apk",
+          "url": "https://github.com/rakeshjagganadh/Melora-Update-Test/releases/download/updater-test-v66/Melora-full-universal-release.apk",
+          "sizeBytes": 57917314,
+          "sha256": "f70c94870087b3be999ce9a091d4f53ff18ccb3ece895be97a7222794e6f54d1"
+        }
+      ]
+    }
+  ]
+}
